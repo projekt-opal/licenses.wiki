@@ -1,0 +1,1 @@
+* Rename org.dice_research.opal to org.example
