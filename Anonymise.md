@@ -1,5 +1,6 @@
 * Check: upb, dice, opal, wilke  
-  `grep -riE "upb|dice|opal|wilke" ./src/`
+  * `grep -riE "upb|dice|opal|wilke" ./src/`
+  * `grep -iE "upb|dice|opal|wilke" ./*`
   * r recursive
   * i Ignore uppercase vs. lowercase.
   * E extended-regexp
